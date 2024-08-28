@@ -1,0 +1,17 @@
+name: "edid-decode"
+description:
+    "Decodes the Extended Display Identification Data (EDID) binary structure "
+    "into a human readable format."
+
+third_party {
+homepage: "https://git.linuxtv.org/edid-decode.git/"
+  identifier {
+    type: "Git"
+    value: "https://git.linuxtv.org/edid-decode.git/"
+    primary_source: true
+    version: "e908154d87394de9e84e900162a3035e6c398fb2"
+  }
+  version: "e908154d87394de9e84e900162a3035e6c398fb2"
+  license_type: NOTICE
+  last_upgrade_date { year: 2024 month: 8 day: 21 }
+}
