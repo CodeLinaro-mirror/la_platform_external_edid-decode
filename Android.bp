@@ -53,5 +53,5 @@ cc_binary {
     ],
 
     host_supported: true,
-
+    vendor_available: true,
 }
